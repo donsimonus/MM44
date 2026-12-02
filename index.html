@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>IT Campus — мероприятия</title>
+
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="my-background">
+
+    <nav class="navbar navbar-expand-lg my-background-card"
+        data-bs-theme="dark">
+
+        <div class="container">
+
+            <a class="navbar-brand fw-bold" href="#">
+                IT Das Boot
+            </a>
+
+            <button class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarMenu"
+                aria-controls="navbarMenu"
+                aria-expanded="false"
+                aria-label="Открыть меню">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarMenu">
+
+                <div class="navbar-nav ms-auto">
+
+                    <a class="nav-link active" href="#">
+                        Главная
+                    </a>
+
+                    <a class="nav-link" href="#events">
+                        Мероприятия
+                    </a>
+
+                    <a class="nav-link" href="#about">
+                        О проекте
+                    </a>
+
+                    <a class="nav-link" href="#contacts">
+                        Контакты
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+    <header class="my-background-header text-white text-center py-5">
+
+        <div class="container">
+
+            <h1 class="display-4 fw-bold">
+                Твое погружение в мире IT
+            </h1>
+
+            <p class="lead">
+                Участвуй в хакатонах, конкурсах и мастер-классах!
+            </p>
+
+            <a href="#events"
+                class="btn btn-outline-light btn-lg mt-3">
+                Смотреть мероприятия
+            </a>
+
+        </div>
+
+    </header>
+
+
+    <div class="container mt-4">
+
+        <div class="alert alert-colorinfo alert-dismissible fade show"
+            role="alert">
+
+            <strong>УСПЕЙ СЕЙЧАС!</strong>
+            МИЛЛИОНЫ УЖЕ ЗАПИСАЛИСЬ НА КУРС!
+
+            <button type="button"
+                class="btn-close"
+                data-bs-dismiss="alert"
+                aria-label="Закрыть">
+            </button>
+
+        </div>
+
+        <div class="alert1 alert-colorwarning" role="alert">
+
+            <strong>Внимание!</strong>
+            ТЫ ПРОСТО ОБЯЗАН ЗАПИСАТЬСЯ НА КУРС!!!!!
+
+        </div>
+
+    </div>
+
+
+    <section class="container my-5" id="events">
+
+        <h2 class="text-center mb-5 text-white">
+            Предстоящие мероприятия
+        </h2>
+
+        <div class="row g-4">
+
+            <div class="col-12 col-md-6 col-lg-4">
+
+                <article class="card h-100 shadow">
+
+                    <img src="https://placehold.co/600x300/2B0A0E/FFFFFF?text=IT+Hackathon"
+                        class="card-img-top"
+                        alt="IT Hackathon">
+
+                    <div class="card-header event-header">
+                        💻 IT
+                    </div>
+
+                    <div class="card-body d-flex flex-column">
+
+                        <span class="badge text-bg-success mb-2 align-self-start">
+                            Регистрация открыта
+                        </span>
+
+                        <h5 class="card-title text-white">
+                            IT Hackathon 2026
+                        </h5>
+
+                        <p class="card-text">
+                            Командное соревнование по разработке
+                            инновационных IT-проектов.
+                        </p>
+
+                        <p class="event-date">
+                            Дата: 15 декабря 2026
+                        </p>
+
+                        <button class="btn event-btn mt-auto"
+                            type="button"
+                            data-bs-toggle="modal"
+                            data-bs-target="#detailsModal">
+
+                            Подробнее
+
+                        </button>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+
+            <div class="col-12 col-md-6 col-lg-4">
+
+                <article class="card h-100 shadow">
+
+                    <img src="https://placehold.co/600x300/2B0A0E/FFFFFF?text=Design+Conference"
+                        class="card-img-top"
+                        alt="Design Conference">
+
+                    <div class="card-header event-header">
+                        🎨 Дизайн
+                    </div>
+
+                    <div class="card-body d-flex flex-column">
+
+                        <span class="badge text-bg-warning mb-2 align-self-start">
+                            Скоро
+                        </span>
+
+                        <h5 class="card-title text-white">
+                            Design Conference
+                        </h5>
+
+                        <p class="card-text">
+                            Конференция о современном веб-дизайне
+                            и создании интерфейсов.
+                        </p>
+
+                        <p class="event-date">
+                            Дата: 20 декабря 2026
+                        </p>
+
+                        <button class="btn btn-outline-primary mt-auto"
+                            type="button"
+                            data-bs-toggle="modal"
+                            data-bs-target="#detailsModal">
+
+                            Подробнее
+
+                        </button>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+
+            <div class="col-12 col-md-6 col-lg-4">
+
+                <article class="card h-100 shadow">
+
+                    <img src="https://placehold.co/600x300/2B0A0E/FFFFFF?text=Startup+Weekend"
+                        class="card-img-top"
+                        alt="Startup Weekend">
+
+                    <div class="card-header event-header">
+                        🚀 Стартапы
+                    </div>
+
+                    <div class="card-body d-flex flex-column">
+
+                        <span class="badge text-bg-success mb-2 align-self-start">
+                            Регистрация открыта
+                        </span>
+
+                        <h5 class="card-title text-white">
+                            Startup Weekend
+                        </h5>
+
+                        <p class="card-text">
+                            Создание собственных бизнес-идей
+                            и презентация стартапов.
+                        </p>
+
+                        <p class="event-date">
+                            Дата: 25 декабря 2026
+                        </p>
+
+                        <button class="btn btn-success mt-auto"
+                            type="button"
+                            data-bs-toggle="modal"
+                            data-bs-target="#detailsModal">
+
+                            Подробнее
+
+                        </button>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+
+            <div class="col-12 col-md-6 col-lg-4">
+
+                <article class="card h-100 shadow">
+
+                    <img src="https://placehold.co/600x300/2B0A0E/FFFFFF?text=Web+Development"
+                        class="card-img-top"
+                        alt="Web Development Day">
+
+                    <div class="card-header event-header">
+                        📚 Образование
+                    </div>
+
+                    <div class="card-body d-flex flex-column">
+
+                        <span class="badge text-bg-secondary mb-2 align-self-start">
+                            Завершено
+                        </span>
+
+                        <h5 class="card-title text-white">
+                            Web Development Day
+                        </h5>
+
+                        <p class="card-text">
+                            Практический мастер-класс по HTML,
+                            CSS и Bootstrap.
+                        </p>
+
+                        <p class="event-date">
+                            Дата: 10 января 2027
+                        </p>
+
+                        <button class="btn event-btn mt-auto"
+                            type="button"
+                            data-bs-toggle="modal"
+                            data-bs-target="#detailsModal">
+
+                            Подробнее
+
+                        </button>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+
+            <div class="col-12 col-md-6 col-lg-4">
+
+                <article class="card h-100 shadow">
+
+                    <img src="https://placehold.co/600x300/2B0A0E/FFFFFF?text=AI+Future"
+                        class="card-img-top"
+                        alt="AI Future">
+
+                    <div class="card-header event-header">
+                        🤖 Технологии
+                    </div>
+
+                    <div class="card-body d-flex flex-column">
+
+                        <span class="badge text-bg-warning mb-2 align-self-start">
+                            Мало мест
+                        </span>
+
+                        <h5 class="card-title text-white">
+                            AI Future 2027
+                        </h5>
+
+                        <p class="card-text">
+                            Знакомство с искусственным интеллектом
+                            и новыми технологиями.
+                        </p>
+
+                        <p class="event-date">
+                            Дата: 15 января 2027
+                        </p>
+
+                        <button class="btn event-btn mt-auto"
+                            type="button"
+                            data-bs-toggle="modal"
+                            data-bs-target="#detailsModal">
+
+                            Подробнее
+
+                        </button>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+
+            <div class="col-12 col-md-6 col-lg-4">
+
+                <article class="card h-100 shadow">
+
+                    <img src="https://placehold.co/600x300/2B0A0E/FFFFFF?text=GameDev+Festival"
+                        class="card-img-top"
+                        alt="GameDev Festival">
+
+                    <div class="card-header event-header">
+                        🎮 Игры
+                    </div>
+
+                    <div class="card-body d-flex flex-column">
+
+                        <span class="badge text-bg-success mb-2 align-self-start">
+                            Регистрация открыта
+                        </span>
+
+                        <h5 class="card-title text-white">
+                            GameDev Festival
+                        </h5>
+
+                        <p class="card-text">
+                            Фестиваль разработки игр, конкурсы
+                            и демонстрация проектов.
+                        </p>
+
+                        <p class="event-date">
+                            Дата: 25 января 2027
+                        </p>
+
+                        <button class="btn event-btn mt-auto"
+                            type="button"
+                            data-bs-toggle="modal"
+                            data-bs-target="#detailsModal">
+
+                            Подробнее
+
+                        </button>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <div class="modal fade"
+        id="detailsModal"
+        tabindex="-1"
+        aria-labelledby="detailsModalLabel"
+        aria-hidden="true">
+
+        <div class="modal-dialog modal-dialog-centered">
+
+            <div class="modal-content my-background-card">
+
+                <div class="modal-header">
+
+                    <h5 class="modal-title text-white"
+                        id="detailsModalLabel">
+
+                        Информация об участии
+
+                    </h5>
+
+                    <button type="button"
+                        class="btn-close btn-close-white"
+                        data-bs-dismiss="modal"
+                        aria-label="Закрыть">
+                    </button>
+
+                </div>
+
+                <div class="modal-body text-white">
+
+                    <p>
+                        Для участия в мероприятиях
+                        необходимо ознакомиться
+                        с программой и условиями.
+                    </p>
+
+                    <p>
+                        Подробную информацию можно
+                        получить у организаторов.
+                    </p>
+
+                </div>
+
+                <div class="modal-footer">
+
+                    <button type="button"
+                        class="btn btn-secondary"
+                        data-bs-dismiss="modal">
+
+                        Закрыть
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <section class="container my-5" id="about">
+
+        <h2 class="text-center mb-4 text-white">
+            Часто задаваемые вопросы
+        </h2>
+
+        <div class="accordion" id="faq">
+
+            <div class="accordion-item">
+
+                <h2 class="accordion-header">
+
+                    <button class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#answer1"
+                        aria-expanded="false"
+                        aria-controls="answer1">
+
+                        Кто может участвовать?
+
+                    </button>
+
+                </h2>
+
+                <div id="answer1"
+                    class="accordion-collapse collapse"
+                    data-bs-parent="#faq">
+
+                    <div class="accordion-body">
+
+                        В учебных мероприятиях могут
+                        участвовать студенты,
+                        интересующиеся IT.
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="accordion-item">
+
+                <h2 class="accordion-header">
+
+                    <button class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#answer2"
+                        aria-expanded="false"
+                        aria-controls="answer2">
+
+                        Нужно ли иметь опыт программирования?
+
+                    </button>
+
+                </h2>
+
+                <div id="answer2"
+                    class="accordion-collapse collapse"
+                    data-bs-parent="#faq">
+
+                    <div class="accordion-body">
+
+                        Нет, для участия в большинстве мероприятий
+                        достаточно интереса к программированию.
+                        Начинающие тоже могут участвовать.
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="accordion-item">
+
+                <h2 class="accordion-header">
+
+                    <button class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#answer3"
+                        aria-expanded="false"
+                        aria-controls="answer3">
+
+                        Как узнать о новых мероприятиях?
+
+                    </button>
+
+                </h2>
+
+                <div id="answer3"
+                    class="accordion-collapse collapse"
+                    data-bs-parent="#faq">
+
+                    <div class="accordion-body">
+
+                        Следите за обновлениями на нашем сайте
+                        и в социальных сетях.
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <footer class="my-background-card text-white text-center py-4"
+        id="contacts">
+
+        <div class="container">
+
+            <h5>IT Das Boot</h5>
+
+            <p>
+                Твое погружение в мире IT
+            </p>
+
+            <p class="mb-0">
+                © 2026 IT Campus. Все права защищены.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <script
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js">
+    </script>
+
+</body>
+
+</html>
